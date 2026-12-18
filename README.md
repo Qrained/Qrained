@@ -1,6 +1,6 @@
 ![Web and Mobile Developer](assets/banner.svg)
 
-## Hi, I’m Qrained 👋
+## Hi, I’m Nur Arina Qistinah 👋
 
 I build mobile apps and websites, and I enjoy working on both sides of the screen. For GlucoWise, that meant designing how a patient logs a meal and how a nutritionist reviews it.
 
