@@ -2,7 +2,7 @@
 
 ## Hi, I’m Nur Arina Qistinah 👋
 
-Software Engineering graduate with an interest in web development, mobile applications and UI/UX design.
+I’m a software engineering graduate interested in web and mobile development and UI/UX design.
 
 [Portfolio source](https://github.com/Qrained/portfolio) · [All repositories](https://github.com/Qrained?tab=repositories)
 
@@ -10,7 +10,7 @@ Software Engineering graduate with an interest in web development, mobile applic
 
 ### [GlucoWise](https://github.com/Qrained/glucowise-diabetes-management-system) · Mobile health
 
-Patients can log glucose readings, find Malaysian foods and share their food diaries with a nutritionist. I built the Flutter app, the REST API and a PHP portal where administrators verify nutritionists.
+Patients can log glucose readings, search for Malaysian foods and share their food diaries with a nutritionist. I built the Flutter app, the REST API and a PHP portal where administrators verify nutritionists.
 
 `Flutter` `Dart` `Node.js` `Express` `MySQL` `PHP`
 
